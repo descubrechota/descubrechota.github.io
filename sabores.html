@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sabores | CHOTA</title><meta name="description" content="Gastronomía y cocina tradicional de Chota."><style>
+:root{--ink:#29251f;--cream:#f6f0e4;--paper:#fffaf0;--rust:#9e432d;--gold:#c58b32;--green:#3c5542;--muted:#6e665c;--line:#ded2bd;--shadow:0 18px 50px #2d21151c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}.sans{font-family:Arial,Helvetica,sans-serif}.eyebrow{font:700 .72rem Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--rust)}
+/* Motivo gráfico inspirado en la geometría y el color de las alforjas chotanas; no sustituye un registro textil documentado. */
+.textile{background-color:#eaf0e8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='58' viewBox='0 0 116 58'%3E%3Crect width='116' height='58' fill='%23eaf0e8'/%3E%3Cg fill='none' stroke-width='2'%3E%3Cpath d='M0 29H116M29 0V58M87 0V58' stroke='%239e432d' opacity='.19'/%3E%3Cpath d='M29 8l10 10-10 10-10-10zM87 30l10 10-10 10-10-10z' stroke='%233c5542' opacity='.30'/%3E%3Cpath d='M58 4l8 8-8 8-8-8zM58 38l8 8-8 8-8-8z' stroke='%23c58b32' opacity='.38'/%3E%3C/g%3E%3C/svg%3E")}
+.topbar{background:#29251f;color:#fff8e9;padding:9px 5vw;display:flex;justify-content:space-between;gap:16px;font: .72rem Arial,sans-serif;letter-spacing:.08em}.nav{position:sticky;top:0;z-index:20;background:#fffaf0ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 5vw}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:48px;height:48px;flex:0 0 48px;object-fit:contain;background:transparent;border:0;border-radius:0;display:block}.brand strong{display:block;font:800 1rem Arial,sans-serif;letter-spacing:.16em}.brand small{display:block;font: .62rem Arial,sans-serif;letter-spacing:.13em;color:var(--muted)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;font:700 .75rem Arial,sans-serif;letter-spacing:.05em}.navlinks a:hover{color:var(--rust)}.menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 11px;font-size:1.2rem}
+.hero{min-height:620px;position:relative;display:flex;align-items:end;color:white;background:#25231f;overflow:hidden}.hero>img{position:absolute;inset:0;opacity:.67}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#171914d9 0%,#17191475 48%,transparent 100%),linear-gradient(0deg,#1719149c,transparent 50%)}.hero-copy{position:relative;z-index:1;padding:7vw 8vw 76px;max-width:850px}.hero .eyebrow{color:#f2c77c}.hero h1{font-size:clamp(3.8rem,10vw,8.4rem);line-height:.88;margin:20px 0 24px;letter-spacing:-.055em;font-weight:500}.hero p{font:1.08rem/1.7 Arial,sans-serif;max-width:560px;color:#fff7e9}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:13px 19px;background:var(--gold);color:#201b15;font:700 .76rem Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase}.btn.ghost{background:transparent;border:1px solid #fff8e9;color:white}
+.strip{padding:16px 5vw;background:var(--rust);color:#fff3df;text-align:center;font:700 .74rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}.section{padding:86px 7vw}.section-head{max-width:760px;margin:0 auto 38px;text-align:center}.section-head h2{font-size:clamp(2.3rem,5vw,4rem);font-weight:500;line-height:1.02;margin:12px 0}.section-head p{font:1rem/1.7 Arial,sans-serif;color:var(--muted)}
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;max-width:1180px;margin:auto}.intro-photo{height:430px;position:relative;box-shadow:var(--shadow)}.intro-photo:after{content:"";position:absolute;inset:12px;border:1px solid #fff9;pointer-events:none}.intro-copy{padding:30px 34px;background:var(--paper);box-shadow:var(--shadow);position:relative}.intro-copy:before,.story-card:before{content:"";height:8px;display:block;background:repeating-linear-gradient(90deg,var(--rust) 0 10px,var(--gold) 10px 16px,var(--green) 16px 25px,#f4e6ca 25px 31px);margin:-30px -34px 28px}.intro-copy h3{font-size:2rem;font-weight:500;line-height:1.1;margin:10px 0}.intro-copy p{font: .96rem/1.8 Arial,sans-serif;color:#5d554b}.note{font: .72rem Arial,sans-serif;color:#887d6e;margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1200px;margin:auto}.story-card{background:var(--paper);box-shadow:var(--shadow);overflow:hidden}.story-card:before{margin:0;height:7px}.story-card .photo{height:230px;overflow:hidden}.story-card .body{padding:22px 24px 26px}.story-card h3{font-size:1.45rem;font-weight:500;line-height:1.12;margin:9px 0}.story-card p{font: .9rem/1.7 Arial,sans-serif;color:#665e53;margin:0}.tag{font:700 .65rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--rust)}.story-card a.more{display:inline-block;margin-top:16px;color:var(--rust);font:700 .72rem Arial,sans-serif;text-decoration:none;letter-spacing:.08em;text-transform:uppercase}
+.band{padding:76px 7vw;background:#304336;color:#fff8e9;position:relative;overflow:hidden}.band:after{content:"";position:absolute;inset:0;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M50 4L96 50 50 96 4 50zM50 24L76 50 50 76 24 50z' fill='none' stroke='%23f2d6a4' stroke-width='2'/%3E%3C/svg%3E");pointer-events:none}.band-inner{position:relative;z-index:1;max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.band h2{font-size:clamp(2.3rem,5vw,4.3rem);font-weight:500;line-height:1;margin:12px 0 20px}.band p{font:1rem/1.8 Arial,sans-serif;color:#e7e0d3}.band .eyebrow{color:#edc67f}.band .photo{height:390px;border:8px solid #ffffff1c;box-shadow:var(--shadow)}
+.timeline{max-width:900px;margin:auto;display:grid;grid-template-columns:130px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.timeline strong{font:700 1rem Arial,sans-serif;color:var(--rust)}.timeline p{margin:0;font: .95rem/1.7 Arial,sans-serif;color:#5e564c}.people{background:#efe4d1}.quote{max-width:850px;margin:0 auto;text-align:center;padding:42px 26px;background:var(--paper);box-shadow:var(--shadow);position:relative}.quote:before{content:"“";font:6rem Georgia;color:#d6b47b;line-height:.5}.quote p{font-size:1.65rem;line-height:1.3;margin:15px 0}.quote small{font: .75rem Arial,sans-serif;color:var(--muted)}
+.footer{background:#211f1a;color:#f6efdf;padding:54px 7vw 24px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px;max-width:1150px;margin:auto}.footer h3{font:700 .8rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#e5bb72}.footer p,.footer a{font:.86rem/1.8 Arial,sans-serif;color:#d4cbbb}.footer a{display:block;text-decoration:none}.copyright{border-top:1px solid #ffffff26;margin:36px auto 0;padding-top:18px;max-width:1150px;font:.7rem Arial,sans-serif;color:#b9ae9d;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.disclaimer{max-width:1150px;margin:18px auto 0;color:#b9ae9d;font:.72rem/1.6 Arial,sans-serif}
+
+.guide-section{padding:86px 7vw;background:#f3ead9}
+.guide-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:28px;align-items:stretch}
+.guide-panel{background:var(--paper);padding:30px;box-shadow:var(--shadow);position:relative}
+.guide-panel:before{content:"";display:block;height:8px;margin:-30px -30px 26px;background:repeating-linear-gradient(90deg,var(--rust) 0 10px,var(--gold) 10px 16px,var(--green) 16px 25px,#f4e6ca 25px 31px)}
+.guide-panel h3{font-size:1.7rem;font-weight:500;line-height:1.1;margin:8px 0 14px}
+.guide-panel p,.guide-panel li{font:.93rem/1.75 Arial,sans-serif;color:#62594e}
+.guide-panel ul{padding-left:20px;margin:12px 0}
+.map-wrap{min-height:420px;background:#e8dfcf;box-shadow:var(--shadow);border:8px solid var(--paper)}
+.map-wrap iframe{width:100%;height:100%;min-height:404px;border:0;display:block}
+.guide-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1180px;margin:28px auto 0}
+.guide-fact{background:var(--paper);padding:18px;border-top:4px solid var(--gold);box-shadow:var(--shadow)}
+.guide-fact strong{display:block;font:700 .75rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);margin-bottom:7px}
+.guide-fact span{font:.88rem/1.6 Arial,sans-serif;color:#62594e}
+@media(max-width:850px){.guide-grid{grid-template-columns:1fr}.map-wrap{min-height:350px}.map-wrap iframe{min-height:340px}.guide-facts{grid-template-columns:1fr}}
+
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fffaf0;flex-direction:column;align-items:flex-start;padding:20px 7vw;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu-btn{display:block}.intro-grid,.band-inner{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.hero{min-height:560px}.intro-photo{height:330px}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.topbar{font-size:.62rem}.section{padding:60px 6vw}.cards{grid-template-columns:1fr}.story-card .photo{height:250px}.hero-copy{padding:0 7vw 55px}.hero{min-height:560px}.hero h1{font-size:4.3rem}.timeline{grid-template-columns:1fr;gap:5px}.footer-grid{grid-template-columns:1fr}.band .photo{height:280px}.intro-copy{padding:26px}.intro-copy:before{margin:-26px -26px 24px}}
+
+.shield-mark{width:42px;height:48px;flex:0 0 42px;object-fit:contain;display:block}
+.brand{gap:10px}
+@media(max-width:760px){.shield-mark{width:34px;height:40px;flex-basis:34px}.brand-mark{width:40px;height:40px;flex-basis:40px}.brand{gap:7px}}
+</style></head><body><div class="topbar"><span>CAJAMARCA · PERÚ</span><span>HISTORIA · CULTURA · TRADICIÓN</span></div>
+<nav class="nav"><a class="brand" href="index.html"><img class="shield-mark" src="escudo-chota.png" alt="Escudo de Chota"><img class="brand-mark" src="logo-chota.png" alt="Logotipo de Chota"><span><strong>CHOTA</strong><small>HISTORIA · CULTURA · TRADICIÓN</small></span></a><button class="menu-btn" aria-label="Abrir menú" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button><div class="navlinks"><a href="historia.html">HISTORIA</a><a href="gente.html">NUESTRA GENTE</a><a href="cultura.html">CULTURA VIVA</a><a href="territorio.html">TERRITORIO</a><a href="sabores.html">SABORES</a><a href="guia.html">GUÍA DEL VIAJERO</a></div></nav><main><div class="strip">CHOTA · SABORES</div><section class="section textile" id="sabores"><div class="section-head"><div class="eyebrow">Capítulo 05 · Cocina con identidad</div><h2>Los sabores también cuentan historias</h2><p>La cocina chotana reúne productos del campo, recetas familiares y formas de compartir que merecen ser documentadas con sus protagonistas.</p></div><div class="intro-grid"><div class="intro-copy"><div class="eyebrow">De la cocina local</div><h3>Chicharrón con mote</h3><p>Un plato emblemático de la gastronomía local, donde el mote y el chicharrón se acompañan con preparaciones y sazones propias de la región. El portal podrá sumar recetas narradas por cocineras y familias de Chota.</p><div class="note">La fotografía es referencial y corresponde a un registro turístico de MINCETUR.</div></div><div class="intro-photo"><img alt="Plato de chicharrón con mote" src="https://consultasenlinea.mincetur.gob.pe/fichaInventario/foto.aspx?cod=625499"/></div></div>
+<style>
+.food-extra-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:34px 0 10px}
+.food-extra-card{background:#fffaf0;border-top:7px solid transparent;border-image:linear-gradient(90deg,#a3442d 0 20%,#d6aa58 20% 40%,#476b45 40% 60%,#a3442d 60% 80%,#d6aa58 80%) 1;box-shadow:0 12px 30px rgba(54,43,29,.10);overflow:hidden}
+.food-extra-card img{width:100%;height:235px;object-fit:cover;display:block}
+.food-extra-copy{padding:22px 23px 25px}
+.food-extra-copy .eyebrow{margin-bottom:10px}
+.food-extra-copy h3{font-family:Georgia,serif;font-size:1.65rem;line-height:1.12;margin:0 0 12px;color:#30291f}
+.food-extra-copy p{font:15px/1.7 Arial,sans-serif;color:#61594e;margin:0}
+.food-extra-copy .note{font:12px/1.5 Arial,sans-serif;color:#8b7b68;margin-top:13px}
+.food-sources{margin:34px 0 0;padding:20px 24px;background:rgba(255,255,255,.58);border-left:4px solid #a3442d;font:13px/1.7 Arial,sans-serif;color:#655b50}
+.food-sources a{color:#8f3f2c}
+@media(max-width:900px){.food-extra-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.food-extra-grid{grid-template-columns:1fr}.food-extra-card img{height:220px}}
+</style>
+<div class="food-extra-grid">
+  <article class="food-extra-card">
+    <img src="https://elcomercio.pe/resizer/v2/FDOIPSZPJ5BVBLCYSONFVDXV34.jpg?auth=51bb88d0413b7a3c74dbbe6414b027cd71f69d0f64fd20c457cf9fb8ee454ff7&height=900&quality=75&smart=true&width=1200" alt="Cuy frito acompañado de papas con ají" loading="lazy">
+    <div class="food-extra-copy">
+      <div class="eyebrow">Cocina de fiesta</div>
+      <h3>Picante de cuy con papa</h3>
+      <p>El cuy, criado tradicionalmente en los hogares andinos, se sirve frito o dorado junto a papas sazonadas con ají y maní. Es una preparación festiva muy apreciada en la gastronomía cajamarquina y presente en las mesas familiares de la provincia.</p>
+      <div class="note">Fotografía referencial de una preparación cajamarquina. La receta puede variar entre familias.</div>
+    </div>
+  </article>
+  <article class="food-extra-card">
+    <img src="https://www.agroperu.pe/wp-content/uploads/agroperu-informa_caldo-verde-cajamarca.jpg" alt="Caldo verde cajamarquino con papas y quesillo" loading="lazy">
+    <div class="food-extra-copy">
+      <div class="eyebrow">Sabores del campo</div>
+      <h3>Caldo verde con quesillo</h3>
+      <p>Una sopa reconfortante preparada con papas, hierbas aromáticas —como paico, perejil y hierbabuena—, huevo y quesillo. En comunidades de Chota, como Masintranca, se conocen variantes locales de esta preparación.</p>
+      <div class="note">Fotografía referencial. Ingredientes y hierbas pueden variar según la localidad.</div>
+    </div>
+  </article>
+  <article class="food-extra-card">
+    <img src="https://wapa.cronosmedia.glr.pe/migration/imagen/2020/07/16/noticia-1594919466-shurumbo-sopa-de-platano-verde-receta-comida-peruana-peru.jpg" alt="Shurumbo, sopa tradicional de plátano verde" loading="lazy">
+    <div class="food-extra-copy">
+      <div class="eyebrow">Cocina de las zonas cálidas</div>
+      <h3>Shurumbo</h3>
+      <p>Una sopa sustanciosa vinculada a las zonas cálidas de Chota y Cutervo. En una de sus versiones se prepara con plátano verde, yuca, caigua y arvejas, con ingredientes y acompañamientos que cambian de acuerdo con cada comunidad.</p>
+      <div class="note">Fotografía referencial de shurumbo; la preparación local puede presentar variantes.</div>
+    </div>
+  </article>
+</div>
+<div class="food-sources">
+  <strong>Fuentes para conocer la gastronomía tradicional:</strong>
+  <ul>
+    <li><a href="https://zeeot.regioncajamarca.gob.pe/sites/default/files/ElementosPatrimonioVivo.pdf" target="_blank" rel="noopener">Gobierno Regional de Cajamarca – Elementos del Patrimonio Vivo</a>.</li>
+    <li><a href="https://www.ccincagarcilaso.gob.pe/wp-content/uploads/2026/03/Chasqui-27_espanol.pdf" target="_blank" rel="noopener">Revista Chasqui – Olla y campo (referencias al caldo verde y shurumbo en Chota)</a>.</li>
+    <li><a href="https://peru.info/es-pe/gastronomia/blogperu/2/13/los-5-platos-cajamarquinos-que-no-debes-perderte" target="_blank" rel="noopener">PROMPERÚ – Platos representativos de Cajamarca</a>.</li>
+  </ul>
+</div>
+</section></main><footer class="footer"><div class="footer-grid"><div><a class="brand" href="index.html"><img class="shield-mark" src="escudo-chota.png" alt="Escudo de Chota"><img class="brand-mark" src="logo-chota.png" alt="Logotipo de Chota"><span><strong style="color:#fff">CHOTA</strong><small style="color:#d4cbbb">HISTORIA · CULTURA · TRADICIÓN</small></span></a><p>Un espacio digital para conocer, valorar y compartir la memoria viva de Chota y sus comunidades.</p></div><div><h3>Explora</h3><a href="historia.html">Nuestra historia</a><a href="gente.html">Nuestra gente</a><a href="cultura.html">Cultura viva</a><a href="territorio.html">Territorio</a><a href="sabores.html">Sabores</a><a href="guia.html">Guía del viajero</a></div><div><h3>Construyamos memoria</h3><p>Este prototipo invita a instituciones, investigadores, fotógrafos, artesanos, docentes y familias a aportar historias, fotografías y testimonios.</p></div></div><div class="disclaimer">Prototipo conceptual no oficial. Las imágenes son referenciales y pertenecen a las fuentes enlazadas. Antes de publicar, se deben gestionar permisos de uso, verificar créditos y reemplazar cualquier imagen que no represente exactamente el lugar o actividad descrita.</div><div class="copyright"><span>© CHOTA · Propuesta de portal cultural y turístico</span><span>Diseño demostrativo · Versión inicial</span></div></footer><script>document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script></body></html>

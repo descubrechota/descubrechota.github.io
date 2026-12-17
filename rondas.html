@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rondas Campesinas | CHOTA</title>
+<meta name="description" content="Historia de las rondas campesinas: su origen en Cuyumalca, Chota, y su desarrollo como organización comunal.">
+<style>
+
+:root{--ink:#29251f;--cream:#f6f0e4;--paper:#fffaf0;--rust:#9e432d;--gold:#c58b32;--green:#3c5542;--muted:#6e665c;--line:#ded2bd;--shadow:0 18px 50px #2d21151c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}.sans{font-family:Arial,Helvetica,sans-serif}.eyebrow{font:700 .72rem Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--rust)}
+/* Motivo gráfico inspirado en la geometría y el color de las alforjas chotanas; no sustituye un registro textil documentado. */
+.textile{background-color:#eaf0e8;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='58' viewBox='0 0 116 58'%3E%3Crect width='116' height='58' fill='%23eaf0e8'/%3E%3Cg fill='none' stroke-width='2'%3E%3Cpath d='M0 29H116M29 0V58M87 0V58' stroke='%239e432d' opacity='.19'/%3E%3Cpath d='M29 8l10 10-10 10-10-10zM87 30l10 10-10 10-10-10z' stroke='%233c5542' opacity='.30'/%3E%3Cpath d='M58 4l8 8-8 8-8-8zM58 38l8 8-8 8-8-8z' stroke='%23c58b32' opacity='.38'/%3E%3C/g%3E%3C/svg%3E")}
+.topbar{background:#29251f;color:#fff8e9;padding:9px 5vw;display:flex;justify-content:space-between;gap:16px;font: .72rem Arial,sans-serif;letter-spacing:.08em}.nav{position:sticky;top:0;z-index:20;background:#fffaf0ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 5vw}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:48px;height:48px;flex:0 0 48px;object-fit:contain;background:transparent;border:0;border-radius:0;display:block}.brand strong{display:block;font:800 1rem Arial,sans-serif;letter-spacing:.16em}.brand small{display:block;font: .62rem Arial,sans-serif;letter-spacing:.13em;color:var(--muted)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;font:700 .75rem Arial,sans-serif;letter-spacing:.05em}.navlinks a:hover{color:var(--rust)}.menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 11px;font-size:1.2rem}
+.hero{min-height:620px;position:relative;display:flex;align-items:end;color:white;background:#25231f;overflow:hidden}.hero>img{position:absolute;inset:0;opacity:.67}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#171914d9 0%,#17191475 48%,transparent 100%),linear-gradient(0deg,#1719149c,transparent 50%)}.hero-copy{position:relative;z-index:1;padding:7vw 8vw 76px;max-width:850px}.hero .eyebrow{color:#f2c77c}.hero h1{font-size:clamp(3.8rem,10vw,8.4rem);line-height:.88;margin:20px 0 24px;letter-spacing:-.055em;font-weight:500}.hero p{font:1.08rem/1.7 Arial,sans-serif;max-width:560px;color:#fff7e9}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;padding:13px 19px;background:var(--gold);color:#201b15;font:700 .76rem Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase}.btn.ghost{background:transparent;border:1px solid #fff8e9;color:white}
+.strip{padding:16px 5vw;background:var(--rust);color:#fff3df;text-align:center;font:700 .74rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}.section{padding:86px 7vw}.section-head{max-width:760px;margin:0 auto 38px;text-align:center}.section-head h2{font-size:clamp(2.3rem,5vw,4rem);font-weight:500;line-height:1.02;margin:12px 0}.section-head p{font:1rem/1.7 Arial,sans-serif;color:var(--muted)}
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;max-width:1180px;margin:auto}.intro-photo{height:430px;position:relative;box-shadow:var(--shadow)}.intro-photo:after{content:"";position:absolute;inset:12px;border:1px solid #fff9;pointer-events:none}.intro-copy{padding:30px 34px;background:var(--paper);box-shadow:var(--shadow);position:relative}.intro-copy:before,.story-card:before{content:"";height:8px;display:block;background:repeating-linear-gradient(90deg,var(--rust) 0 10px,var(--gold) 10px 16px,var(--green) 16px 25px,#f4e6ca 25px 31px);margin:-30px -34px 28px}.intro-copy h3{font-size:2rem;font-weight:500;line-height:1.1;margin:10px 0}.intro-copy p{font: .96rem/1.8 Arial,sans-serif;color:#5d554b}.note{font: .72rem Arial,sans-serif;color:#887d6e;margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1200px;margin:auto}.story-card{background:var(--paper);box-shadow:var(--shadow);overflow:hidden}.story-card:before{margin:0;height:7px}.story-card .photo{height:230px;overflow:hidden}.story-card .body{padding:22px 24px 26px}.story-card h3{font-size:1.45rem;font-weight:500;line-height:1.12;margin:9px 0}.story-card p{font: .9rem/1.7 Arial,sans-serif;color:#665e53;margin:0}.tag{font:700 .65rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--rust)}.story-card a.more{display:inline-block;margin-top:16px;color:var(--rust);font:700 .72rem Arial,sans-serif;text-decoration:none;letter-spacing:.08em;text-transform:uppercase}
+.band{padding:76px 7vw;background:#304336;color:#fff8e9;position:relative;overflow:hidden}.band:after{content:"";position:absolute;inset:0;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cpath d='M50 4L96 50 50 96 4 50zM50 24L76 50 50 76 24 50z' fill='none' stroke='%23f2d6a4' stroke-width='2'/%3E%3C/svg%3E");pointer-events:none}.band-inner{position:relative;z-index:1;max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.band h2{font-size:clamp(2.3rem,5vw,4.3rem);font-weight:500;line-height:1;margin:12px 0 20px}.band p{font:1rem/1.8 Arial,sans-serif;color:#e7e0d3}.band .eyebrow{color:#edc67f}.band .photo{height:390px;border:8px solid #ffffff1c;box-shadow:var(--shadow)}
+.timeline{max-width:900px;margin:auto;display:grid;grid-template-columns:130px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}.timeline strong{font:700 1rem Arial,sans-serif;color:var(--rust)}.timeline p{margin:0;font: .95rem/1.7 Arial,sans-serif;color:#5e564c}.people{background:#efe4d1}.quote{max-width:850px;margin:0 auto;text-align:center;padding:42px 26px;background:var(--paper);box-shadow:var(--shadow);position:relative}.quote:before{content:"“";font:6rem Georgia;color:#d6b47b;line-height:.5}.quote p{font-size:1.65rem;line-height:1.3;margin:15px 0}.quote small{font: .75rem Arial,sans-serif;color:var(--muted)}
+.footer{background:#211f1a;color:#f6efdf;padding:54px 7vw 24px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px;max-width:1150px;margin:auto}.footer h3{font:700 .8rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#e5bb72}.footer p,.footer a{font:.86rem/1.8 Arial,sans-serif;color:#d4cbbb}.footer a{display:block;text-decoration:none}.copyright{border-top:1px solid #ffffff26;margin:36px auto 0;padding-top:18px;max-width:1150px;font:.7rem Arial,sans-serif;color:#b9ae9d;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.disclaimer{max-width:1150px;margin:18px auto 0;color:#b9ae9d;font:.72rem/1.6 Arial,sans-serif}
+
+.guide-section{padding:86px 7vw;background-color:#eaf0e8}
+.guide-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:28px;align-items:stretch}
+.guide-panel{background:var(--paper);padding:30px;box-shadow:var(--shadow);position:relative}
+.guide-panel:before{content:"";display:block;height:8px;margin:-30px -30px 26px;background:repeating-linear-gradient(90deg,var(--rust) 0 10px,var(--gold) 10px 16px,var(--green) 16px 25px,#f4e6ca 25px 31px)}
+.guide-panel h3{font-size:1.7rem;font-weight:500;line-height:1.1;margin:8px 0 14px}
+.guide-panel p,.guide-panel li{font:.93rem/1.75 Arial,sans-serif;color:#62594e}
+.guide-panel ul{padding-left:20px;margin:12px 0}
+.map-wrap{min-height:420px;background:#e8dfcf;box-shadow:var(--shadow);border:8px solid var(--paper)}
+.map-wrap iframe{width:100%;height:100%;min-height:404px;border:0;display:block}
+.guide-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1180px;margin:28px auto 0}
+.guide-fact{background:var(--paper);padding:18px;border-top:4px solid var(--gold);box-shadow:var(--shadow)}
+.guide-fact strong{display:block;font:700 .75rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);margin-bottom:7px}
+.guide-fact span{font:.88rem/1.6 Arial,sans-serif;color:#62594e}
+@media(max-width:850px){.guide-grid{grid-template-columns:1fr}.map-wrap{min-height:350px}.map-wrap iframe{min-height:340px}.guide-facts{grid-template-columns:1fr}}
+
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fffaf0;flex-direction:column;align-items:flex-start;padding:20px 7vw;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu-btn{display:block}.intro-grid,.band-inner{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.hero{min-height:560px}.intro-photo{height:330px}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.topbar{font-size:.62rem}.section{padding:60px 6vw}.cards{grid-template-columns:1fr}.story-card .photo{height:250px}.hero-copy{padding:0 7vw 55px}.hero{min-height:560px}.hero h1{font-size:4.3rem}.timeline{grid-template-columns:1fr;gap:5px}.footer-grid{grid-template-columns:1fr}.band .photo{height:280px}.intro-copy{padding:26px}.intro-copy:before{margin:-26px -26px 24px}}
+
+.shield-mark{width:42px;height:48px;flex:0 0 42px;object-fit:contain;display:block}
+.brand{gap:10px}
+@media(max-width:760px){.shield-mark{width:34px;height:40px;flex-basis:34px}.brand-mark{width:40px;height:40px;flex-basis:40px}.brand{gap:7px}}
+
+.history-wrap{max-width:1050px;margin:auto}
+.history-lead{font:1.05rem/1.85 Arial,sans-serif;color:#5d554b;max-width:850px;margin:0 auto 38px;text-align:center}
+.history-panel{background:var(--paper);padding:clamp(24px,5vw,52px);box-shadow:var(--shadow);margin:28px auto;max-width:1050px;position:relative}
+.history-panel:before{content:"";height:8px;display:block;background:repeating-linear-gradient(90deg,var(--rust) 0 10px,var(--gold) 10px 16px,var(--green) 16px 25px,#f4e6ca 25px 31px);margin:calc(clamp(24px,5vw,52px)*-1) calc(clamp(24px,5vw,52px)*-1) 28px}
+.history-panel h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:500;line-height:1.08;margin:8px 0 18px}
+.history-panel p,.history-panel li{font: .97rem/1.85 Arial,sans-serif;color:#5d554b}
+.history-panel ul{padding-left:22px}
+.history-timeline{max-width:900px;margin:35px auto}
+.history-timeline .timeline{grid-template-columns:150px 1fr}
+.source-list a{color:var(--rust);overflow-wrap:anywhere}
+.back-link{display:inline-block;margin-top:22px;padding:12px 18px;background:var(--green);color:white;text-decoration:none;font:700 .75rem Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.legal-note{border-left:4px solid var(--gold);padding:14px 18px;background:#f5eddd;font: .9rem/1.7 Arial,sans-serif;color:#5d554b}
+@media(max-width:760px){.history-timeline .timeline{grid-template-columns:1fr;gap:6px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>CAJAMARCA · PERÚ</span><span>HISTORIA · CULTURA · TRADICIÓN</span></div>
+<nav class="nav"><a class="brand" href="index.html"><img class="shield-mark" src="escudo-chota.png" alt="Escudo de Chota"><img class="brand-mark" src="logo-chota.png" alt="Logotipo de Chota"><span><strong>CHOTA</strong><small>HISTORIA · CULTURA · TRADICIÓN</small></span></a><button class="menu-btn" aria-label="Abrir menú" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button><div class="navlinks"><a href="historia.html">HISTORIA</a><a href="gente.html">NUESTRA GENTE</a><a href="cultura.html">CULTURA VIVA</a><a href="territorio.html">TERRITORIO</a><a href="sabores.html">SABORES</a><a href="guia.html">GUÍA DEL VIAJERO</a></div></nav>
+<main>
+<div class="strip">MEMORIA COMUNAL · CUYUMALCA · CHOTA</div>
+<section class="section textile">
+  <div class="section-head">
+    <div class="eyebrow">Historia viva · Cajamarca, Perú</div>
+    <h2>El nacimiento de las rondas campesinas</h2>
+    <p>Una experiencia de organización comunal nacida en Cuyumalca que forma parte de la memoria histórica de Chota y del Perú.</p>
+  </div>
+  <div class="history-wrap">
+    <p class="history-lead">La historia de las rondas campesinas no pertenece a una sola persona: surgió de una decisión colectiva de familias, padres de familia, docentes y vecinos que buscaron proteger su comunidad ante los robos y la limitada respuesta institucional de aquellos años.</p>
+    <article class="history-panel">
+      <div class="eyebrow">El contexto</div>
+      <h2>Una comunidad que decidió organizarse</h2>
+      <p>Durante 1976, la comunidad de Cuyumalca afrontaba robos que afectaban, entre otros bienes, a su centro educativo y a las familias. La preocupación por la seguridad comunal llevó a conversar sobre una forma organizada de vigilancia y protección de los bienes compartidos.</p>
+      <p>La propuesta se debatió en reuniones comunales. Las fuentes históricas reconocen el papel de Régulo Oblitas Herrera, entonces teniente gobernador, en impulsar la organización; también documentan la participación y el acuerdo de los padres de familia y de numerosos comuneros. Es importante reconocer ambos aspectos: el impulso de personas concretas y la decisión colectiva que hizo posible la ronda.</p>
+    </article>
+    <article class="history-panel">
+      <div class="eyebrow">La fecha fundacional</div>
+      <h2>29 de diciembre de 1976</h2>
+      <p>En Cuyumalca, distrito y provincia de Chota, se acordó organizar las llamadas <strong>«Rondas Nocturnas»</strong>. La vigilancia se realizó mediante turnos comunales para cuidar el centro educativo, las viviendas y los bienes de los pobladores.</p>
+      <p>La documentación consultada identifica esa fecha como el inicio de la primera organización de rondas campesinas reconocida en esta tradición histórica. La experiencia se extendió progresivamente a otras comunidades de Cajamarca y, después, a otras regiones del país.</p>
+    </article>
+    <div class="history-timeline">
+      <div class="timeline"><strong>1976</strong><p>En Cuyumalca se toma el acuerdo comunal de organizar las Rondas Nocturnas, como respuesta a los robos que afectaban a la escuela y a las familias.</p></div>
+      <div class="timeline"><strong>Años siguientes</strong><p>La experiencia se difunde por comunidades vecinas y distintas provincias de Cajamarca. Las rondas amplían sus tareas de organización y apoyo comunal según las necesidades locales.</p></div>
+      <div class="timeline"><strong>29 de diciembre</strong><p>La Ley N.º 27908 establece esta fecha como el Día de las Rondas Campesinas y declara a Cuyumalca cuna y patrimonio histórico de las Rondas Campesinas del Perú.</p></div>
+    </div>
+    <article class="history-panel">
+      <div class="eyebrow">Una memoria colectiva</div>
+      <h2>De Cuyumalca al reconocimiento nacional</h2>
+      <p>La experiencia de Cuyumalca se convirtió en un referente para la organización rural. Su desarrollo estuvo ligado a la vigilancia comunal, la cooperación entre vecinos y la búsqueda de respuestas frente a problemas que afectaban la vida cotidiana de las comunidades.</p>
+      <p>La Ley N.º 27908, Ley de Rondas Campesinas, reconoce a estas organizaciones y establece el 29 de diciembre como su día. El reconocimiento legal también declara a Cuyumalca, en Chota, como cuna y patrimonio histórico de las rondas campesinas del Perú.</p>
+      <div class="legal-note"><strong>Una precisión importante:</strong> la historia se presenta desde su dimensión social y comunal. El reconocimiento de las rondas no significa que cualquier actuación esté por encima de los derechos fundamentales; su organización y actuación deben respetar la Constitución y el marco legal vigente.</div>
+    </article>
+    <article class="history-panel">
+      <div class="eyebrow">Fuentes para profundizar</div>
+      <h2>Documentación y referencias</h2>
+      <ul class="source-list">
+        <li><a href="https://www.pj.gob.pe/wps/wcm/connect/39dfca804d25bf7ea42bb5dd50fa768f/La_aplicacio%CC%81n_del_Acuerdo_Plenario_sobre_Rondas_Campesinas_y_Derecho_Penal_Salas_Penales_de_Cajamarca_2010-2014.pdf" target="_blank" rel="noopener">Poder Judicial – La aplicación del Acuerdo Plenario sobre Rondas Campesinas y Derecho Penal (Salas Penales de Cajamarca, 2010–2014).</a></li>
+        <li><a href="https://centroderecursos.cultura.pe/sites/default/files/rb/pdf/stratamiento%20de%20conflictos.pdf" target="_blank" rel="noopener">Centro de Recursos Interculturales – El tratamiento de conflictos: un estudio de actas en 133 comunidades.</a></li>
+        <li><a href="https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/5A1E153E23C608340525811C0070C59E/$FILE/DGDOJ-Compendio-Normativo-Derechos-de-los-Pueblos-Ind%C3%ADgenas.pdf" target="_blank" rel="noopener">Congreso de la República – Compendio normativo y jurisprudencial sobre derechos de los pueblos indígenas, comunidades campesinas y nativas (Ley N.º 27908).</a></li>
+        <li><a href="https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=4982" target="_blank" rel="noopener">MINCETUR – Ficha de inventario turístico de Cuyumalca.</a></li>
+      </ul>
+      <a class="back-link" href="gente.html">← Volver a Nuestra Gente</a>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="topbar"><span>CHOTA · CAJAMARCA · PERÚ</span><span>UNA TIERRA, MUCHAS HISTORIAS</span></footer>
+</body>
+</html>

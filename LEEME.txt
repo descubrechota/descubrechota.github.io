@@ -1,0 +1,14 @@
+CHOTA – PROTOTIPO MULTIPÁGINA
+
+Abra index.html en Chrome. Cada opción del menú abre un archivo HTML independiente. Mantenga todos los archivos en la misma carpeta. Se requiere Internet para cargar fotografías externas y Google Maps.
+
+Archivos: index.html, historia.html, gente.html, rondas.html, cultura.html, territorio.html, sabores.html, guia.html.
+
+Nueva página: registro-artesanal.html (enlace desde Nuestra Gente; incluye retorno a gente.html y consulta oficial MINCETUR).
+
+
+LOGO PERSONALIZADO: se incorporó logo-chota.png y se actualizó el emblema del encabezado en todas las páginas. Mantenga el PNG junto a los archivos HTML.
+
+ESCUDO: se añadió escudo-chota.png a la izquierda del logotipo CHOTA en el encabezado de todas las páginas. Mantenga ambos archivos PNG junto a los HTML.
+
+PÁGINA HISTÓRICA: se añadió rondas.html con una reseña sobre el origen de las rondas campesinas en Cuyumalca y referencias documentales. El enlace 'Conocer su historia' de gente.html abre esta página.
